@@ -231,7 +231,7 @@ const store = {
   get(k) { try { return localStorage.getItem(k); } catch { return null; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} }
 };
-const PEER_OPTIONS = { host: 'meh-sync-server.onrender.com', port: 443, path: '/', secure: true, debug: 3 };
+const PEER_OPTIONS = { host: 'meh-sync-mehmeh.msk1.amvera.tech', port: 443, path: '/', secure: true, debug: 3 };
 const CHARS = 'abcdefghjkmnpqrstuvwxyz23456789';
 const newCode = () => Array.from({ length: 6 }, () => CHARS[Math.floor(Math.random() * CHARS.length)]).join('');
 
